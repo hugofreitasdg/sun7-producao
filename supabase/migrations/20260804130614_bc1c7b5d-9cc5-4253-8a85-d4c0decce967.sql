@@ -1,0 +1,12 @@
+ALTER TABLE public.orders REPLICA IDENTITY FULL;
+ALTER TABLE public.clients REPLICA IDENTITY FULL;
+ALTER TABLE public.order_notes REPLICA IDENTITY FULL;
+ALTER TABLE public.order_history REPLICA IDENTITY FULL;
+ALTER TABLE public.order_assignments REPLICA IDENTITY FULL;
+ALTER TABLE public.order_payments REPLICA IDENTITY FULL;
+ALTER PUBLICATION supabase_realtime ADD TABLE public.orders;
+ALTER PUBLICATION supabase_realtime ADD TABLE public.clients;
+ALTER PUBLICATION supabase_realtime ADD TABLE public.order_notes;
+ALTER PUBLICATION supabase_realtime ADD TABLE public.order_history;
+ALTER PUBLICATION supabase_realtime ADD TABLE public.order_assignments;
+ALTER PUBLICATION supabase_realtime ADD TABLE public.order_payments;
